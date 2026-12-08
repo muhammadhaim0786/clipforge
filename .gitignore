@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+clips/
+*.mp4
+*.wav
+# Generated test fixture video (24 MB binary). Regenerate it with:
+#   python3 tools/make_test_video.py
+# The small .srt next to it is kept in the repo.
+tests/fixtures/*.mp4

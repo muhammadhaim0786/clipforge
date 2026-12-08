@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:12,000
+Welcome back to the show. Today we are talking about software testing, and why most teams get it wrong.
+
+2
+00:00:13,000 --> 00:00:38,000
+How do you catch a bug that only appears once in a thousand runs? The secret is to stop guessing and start measuring.
+
+3
+00:00:39,000 --> 00:01:04,000
+Here are three things I check first. One, the test order. Two, shared state between tests. Three, the clock.
+
+4
+00:01:05,000 --> 00:01:30,000
+The biggest mistake teams make is rerunning a red test until it goes green. That hides the bug instead of fixing it.

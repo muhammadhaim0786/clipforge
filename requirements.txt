@@ -1,0 +1,3 @@
+# ClipForge has no required dependencies beyond Python 3.10+ and ffmpeg.
+# Optional: local transcription (fully offline after the first model download).
+faster-whisper

@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:07,240
+Welcome back to the show. Today we are talking about software testing, and why most teams get it wrong.
+
+2
+00:00:08,240 --> 00:00:19,240
+How do you catch a bug that only appears once in a thousand runs? The secret is to stop guessing and start measuring. Flaky tests are not random, they leave fingerprints.
+
+3
+00:00:20,740 --> 00:00:33,260
+Here are three things I check first. One, the test order. Two, shared state between tests. Three, the clock. If your test depends on the time of day, it will fail at midnight.
+
+4
+00:00:34,260 --> 00:00:45,940
+Let me tell you a quick story. Last year a test failed only on Fridays. It took us two weeks to find it. The cause was a cleanup job that ran every Friday at noon.
+
+5
+00:00:47,940 --> 00:00:59,180
+The biggest mistake teams make is rerunning a red test until it goes green. That hides the bug instead of fixing it. Never do that. Quarantine it, log it, fix it.
+
+6
+00:01:00,180 --> 00:01:10,180
+So what should you do on Monday morning? Open your flakiest test, read it like a crime scene, and ask what changed. That is all for today. Thanks for listening.
+
